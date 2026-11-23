@@ -7,7 +7,7 @@
 
 import UIKit
 
-class ListViewController: UIViewController, UITableViewDataSource, UISearchBarDelegate {
+class ListViewController: UIViewController, UITableViewDataSource, UISearchBarDelegate, UITableViewDelegate {
     // MARK: - Propiedades
     var horoscopeList:[Horoscope] = Horoscope.horoscopeList
     let elements = ["Fuego","Tierra","Aire","Agua"]
@@ -31,6 +31,9 @@ class ListViewController: UIViewController, UITableViewDataSource, UISearchBarDe
         navigationController?.navigationBar.largeTitleTextAttributes = attributes
         
         tableView.dataSource = self
+        tableView.delegate = self
+        tableView.backgroundColor = .clear
+        tableView.sectionHeaderTopPadding = 0
         
     }
     /* Otra manera de Onresume
@@ -67,6 +70,15 @@ class ListViewController: UIViewController, UITableViewDataSource, UISearchBarDe
     }
     func tableView(_ tableView: UITableView, titleForHeaderInSection section: Int) -> String? {
         return elements[section]
+    }
+    func tableView(_ tableView: UITableView, willDisplayHeaderView view: UIView, forSection section: Int) {
+        if let header = view as? UITableViewHeaderFooterView {
+            header.textLabel?.textColor = UIColor(named: "MysticPurple")
+            //header.textLabel?.tintColor = UIColor(named: "MysticPurple")
+            header.backgroundView = UIView()
+            header.backgroundView?.backgroundColor = .clear
+            header.contentView.backgroundColor = .clear
+        }
     }
     func tableView(_ tableView: UITableView, cellForRowAt indexPath: IndexPath) -> UITableViewCell {
         let cell = tableView.dequeueReusableCell(withIdentifier: "Horoscope Cell", for: indexPath) as! HoroscopeViewCell

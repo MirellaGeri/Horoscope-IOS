@@ -17,9 +17,12 @@
                         <rect key="frame" x="0.0" y="0.0" width="402" height="874"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <subviews>
+                            <imageView userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="backgrounStar" translatesAutoresizingMaskIntoConstraints="NO" id="GVf-kY-blg">
+                                <rect key="frame" x="0.0" y="0.0" width="402" height="874"/>
+                            </imageView>
                             <tableView clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="prototypes" style="plain" separatorStyle="default" rowHeight="90" estimatedRowHeight="-1" sectionHeaderHeight="-1" estimatedSectionHeaderHeight="-1" sectionFooterHeight="-1" estimatedSectionFooterHeight="-1" translatesAutoresizingMaskIntoConstraints="NO" id="b7C-FJ-Bmm">
                                 <rect key="frame" x="0.0" y="0.0" width="402" height="874"/>
-                                <color key="backgroundColor" name="MysticBackground"/>
+                                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
                                 <prototypes>
                                     <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" selectionStyle="blue" hidesAccessoryWhenEditing="NO" indentationLevel="1" indentationWidth="0.0" reuseIdentifier="Horoscope Cell" rowHeight="90" id="ypm-Jx-LBz" customClass="HoroscopeViewCell" customModule="Horoscopo" customModuleProvider="target">
                                         <rect key="frame" x="0.0" y="50" width="402" height="90"/>
@@ -64,7 +67,7 @@
                                                 <constraint firstAttribute="bottom" secondItem="x4E-68-NgN" secondAttribute="bottom" constant="8" id="yvF-fB-3a1"/>
                                             </constraints>
                                         </tableViewCellContentView>
-                                        <color key="backgroundColor" name="MysticBackground"/>
+                                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
                                         <connections>
                                             <outlet property="cardView" destination="x4E-68-NgN" id="Ff8-ri-JWD"/>
                                             <outlet property="datesLabel" destination="G0d-xf-z12" id="dDK-eY-gxD"/>
@@ -79,10 +82,14 @@
                         </subviews>
                         <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
                         <constraints>
+                            <constraint firstItem="GVf-kY-blg" firstAttribute="top" secondItem="8bC-Xf-vdC" secondAttribute="top" id="2rd-fQ-xc8"/>
+                            <constraint firstAttribute="trailing" secondItem="GVf-kY-blg" secondAttribute="trailing" id="3sw-Ns-v0Q"/>
+                            <constraint firstItem="GVf-kY-blg" firstAttribute="leading" secondItem="8bC-Xf-vdC" secondAttribute="leading" id="CjD-QU-bBW"/>
                             <constraint firstItem="b7C-FJ-Bmm" firstAttribute="top" secondItem="8bC-Xf-vdC" secondAttribute="top" id="PN9-PN-VMe"/>
                             <constraint firstAttribute="trailing" secondItem="b7C-FJ-Bmm" secondAttribute="trailing" id="X5l-jr-rBu"/>
                             <constraint firstAttribute="bottom" secondItem="b7C-FJ-Bmm" secondAttribute="bottom" id="edh-qG-Zyf"/>
                             <constraint firstItem="b7C-FJ-Bmm" firstAttribute="leading" secondItem="8bC-Xf-vdC" secondAttribute="leading" id="fe5-gH-Oub"/>
+                            <constraint firstAttribute="bottom" secondItem="GVf-kY-blg" secondAttribute="bottom" id="toL-Uq-IqF"/>
                         </constraints>
                     </view>
                     <navigationItem key="navigationItem" title="Zodiac" id="Ulg-5s-cs0"/>
@@ -216,25 +223,26 @@
     </scenes>
     <resources>
         <image name="aries-icon" width="800" height="800"/>
+        <image name="backgrounStar" width="1024" height="1024"/>
         <image name="calendar" catalog="system" width="128" height="111"/>
         <image name="calendar.day" catalog="system" width="128" height="111"/>
         <image name="heart.fill" catalog="system" width="128" height="111"/>
         <image name="rectangle.split.3x1" catalog="system" width="128" height="97"/>
         <image name="square.and.arrow.up.fill" catalog="system" width="114" height="128"/>
         <namedColor name="Favorite">
-            <color red="0.3345566987991333" green="0.072868764400482178" blue="0.33468323945999146" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+            <color red="0.33499997854232788" green="0.072999998927116394" blue="0.33499997854232788" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
         </namedColor>
         <namedColor name="MysticBackground">
-            <color red="0.7138671875" green="0.6469726562" blue="0.7880859375" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+            <color red="0.71399998664855957" green="0.6470000147819519" blue="0.78799998760223389" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
         </namedColor>
         <namedColor name="MysticCard">
-            <color red="0.8315429688" green="0.7841796875" blue="0.9018554688" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+            <color red="0.8320000171661377" green="0.7839999794960022" blue="0.90200001001358032" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
         </namedColor>
         <namedColor name="MysticGold">
-            <color red="0.3332519531" green="0.074523933230000006" blue="0.3332519531" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+            <color red="0.33300000429153442" green="0.075000002980232239" blue="0.33300000429153442" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
         </namedColor>
         <namedColor name="MysticPurple">
-            <color red="0.1254882812" green="0.1058959961" blue="0.1999511719" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+            <color red="0.8310546875" green="0.7841796875" blue="0.9018554688" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
         </namedColor>
         <systemColor name="labelColor">
             <color white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
