@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="25408" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="T8Y-oU-W2k">
-    <device id="retina6_3" orientation="portrait" appearance="light"/>
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
     <dependencies>
         <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="25407"/>
+        <capability name="Image references" minToolsVersion="12.0"/>
         <capability name="Named colors" minToolsVersion="9.0"/>
         <capability name="Safe area layout guides" minToolsVersion="9.0"/>
         <capability name="System colors in document resources" minToolsVersion="11.0"/>
@@ -14,25 +15,25 @@
             <objects>
                 <viewController id="BYZ-38-t0r" customClass="ListViewController" customModule="Horoscopo" customModuleProvider="target" sceneMemberID="viewController">
                     <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
-                        <rect key="frame" x="0.0" y="0.0" width="402" height="874"/>
+                        <rect key="frame" x="0.0" y="0.0" width="414" height="896"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <subviews>
                             <imageView userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="backgrounStar" translatesAutoresizingMaskIntoConstraints="NO" id="GVf-kY-blg">
-                                <rect key="frame" x="0.0" y="0.0" width="402" height="874"/>
+                                <rect key="frame" x="0.0" y="0.0" width="414" height="896"/>
                             </imageView>
                             <tableView clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="prototypes" style="plain" separatorStyle="default" rowHeight="90" estimatedRowHeight="-1" sectionHeaderHeight="-1" estimatedSectionHeaderHeight="-1" sectionFooterHeight="-1" estimatedSectionFooterHeight="-1" translatesAutoresizingMaskIntoConstraints="NO" id="b7C-FJ-Bmm">
-                                <rect key="frame" x="0.0" y="0.0" width="402" height="874"/>
+                                <rect key="frame" x="0.0" y="0.0" width="414" height="896"/>
                                 <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
                                 <prototypes>
                                     <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" selectionStyle="blue" hidesAccessoryWhenEditing="NO" indentationLevel="1" indentationWidth="0.0" reuseIdentifier="Horoscope Cell" rowHeight="90" id="ypm-Jx-LBz" customClass="HoroscopeViewCell" customModule="Horoscopo" customModuleProvider="target">
-                                        <rect key="frame" x="0.0" y="50" width="402" height="90"/>
+                                        <rect key="frame" x="0.0" y="50" width="414" height="90"/>
                                         <autoresizingMask key="autoresizingMask"/>
                                         <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" insetsLayoutMarginsFromSafeArea="NO" tableViewCell="ypm-Jx-LBz" id="gsH-Bc-U8J">
-                                            <rect key="frame" x="0.0" y="0.0" width="402" height="90"/>
+                                            <rect key="frame" x="0.0" y="0.0" width="414" height="90"/>
                                             <autoresizingMask key="autoresizingMask"/>
                                             <subviews>
                                                 <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="x4E-68-NgN" userLabel="CardView">
-                                                    <rect key="frame" x="16" y="8" width="370" height="74"/>
+                                                    <rect key="frame" x="16" y="8" width="382" height="74"/>
                                                     <color key="backgroundColor" name="MysticCard"/>
                                                 </view>
                                                 <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" image="aries-icon" translatesAutoresizingMaskIntoConstraints="NO" id="BZm-fZ-NnH">
@@ -41,21 +42,21 @@
                                                     <color key="tintColor" systemColor="labelColor"/>
                                                 </imageView>
                                                 <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Horoscope Name" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="h4A-mf-kHu">
-                                                    <rect key="frame" x="87" y="22" width="223" height="21"/>
+                                                    <rect key="frame" x="87" y="22" width="235" height="21"/>
                                                     <autoresizingMask key="autoresizingMask" widthSizable="YES" flexibleMaxY="YES"/>
                                                     <fontDescription key="fontDescription" type="boldSystem" pointSize="20"/>
                                                     <nil key="textColor"/>
                                                     <nil key="highlightedColor"/>
                                                 </label>
                                                 <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Horoscope dates" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="G0d-xf-z12">
-                                                    <rect key="frame" x="87" y="51" width="223" height="21"/>
+                                                    <rect key="frame" x="87" y="51" width="235" height="21"/>
                                                     <autoresizingMask key="autoresizingMask" widthSizable="YES" flexibleMaxY="YES"/>
                                                     <fontDescription key="fontDescription" type="system" pointSize="17"/>
                                                     <color key="textColor" systemColor="secondaryLabelColor"/>
                                                     <nil key="highlightedColor"/>
                                                 </label>
                                                 <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" image="heart.fill" catalog="system" translatesAutoresizingMaskIntoConstraints="NO" id="eHD-wH-nOG">
-                                                    <rect key="frame" x="342" y="24" width="34" height="34"/>
+                                                    <rect key="frame" x="354" y="24" width="34" height="34"/>
                                                     <autoresizingMask key="autoresizingMask" flexibleMinX="YES" flexibleMinY="YES" flexibleMaxY="YES"/>
                                                     <color key="tintColor" name="Favorite"/>
                                                 </imageView>
@@ -106,24 +107,28 @@
             <objects>
                 <viewController id="les-QW-y6a" customClass="DetailViewController" customModule="Horoscopo" customModuleProvider="target" sceneMemberID="viewController">
                     <view key="view" contentMode="scaleToFill" id="Gej-kX-gzj">
-                        <rect key="frame" x="0.0" y="0.0" width="402" height="874"/>
+                        <rect key="frame" x="0.0" y="0.0" width="414" height="896"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <subviews>
+                            <imageView userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" image="backgrounStar" translatesAutoresizingMaskIntoConstraints="NO" id="563-cZ-l8g">
+                                <rect key="frame" x="0.0" y="0.0" width="414" height="896"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                            </imageView>
                             <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="bJ5-1k-0Zn" userLabel="Content View">
-                                <rect key="frame" x="0.0" y="116" width="402" height="724"/>
+                                <rect key="frame" x="0.0" y="102" width="414" height="760"/>
                                 <subviews>
                                     <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" image="aries-icon" translatesAutoresizingMaskIntoConstraints="NO" id="B8G-tU-Uuc">
-                                        <rect key="frame" x="108" y="6" width="184" height="184"/>
+                                        <rect key="frame" x="108" y="6" width="196" height="184"/>
                                         <autoresizingMask key="autoresizingMask" widthSizable="YES" flexibleMaxY="YES"/>
                                         <color key="tintColor" name="MysticPurple"/>
                                     </imageView>
                                     <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" image="aries-icon" translatesAutoresizingMaskIntoConstraints="NO" id="3cO-K6-NMo">
-                                        <rect key="frame" x="110" y="8" width="180" height="180"/>
+                                        <rect key="frame" x="110" y="8" width="192" height="180"/>
                                         <autoresizingMask key="autoresizingMask" widthSizable="YES" flexibleMaxY="YES"/>
                                         <color key="tintColor" name="MysticGold"/>
                                     </imageView>
                                     <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Horoscope Name" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="ZAw-df-e1I">
-                                        <rect key="frame" x="8" y="196" width="386" height="27"/>
+                                        <rect key="frame" x="8" y="196" width="398" height="27"/>
                                         <autoresizingMask key="autoresizingMask" flexibleMinX="YES" widthSizable="YES" flexibleMaxX="YES" flexibleMaxY="YES"/>
                                         <fontDescription key="fontDescription" type="boldSystem" pointSize="22"/>
                                         <color key="textColor" name="MysticGold"/>
@@ -131,34 +136,69 @@
                                         <color key="shadowColor" name="MysticPurple"/>
                                     </label>
                                     <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Horoscope dates" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="1A7-Um-2QU">
-                                        <rect key="frame" x="8" y="231" width="386" height="21"/>
+                                        <rect key="frame" x="8" y="231" width="398" height="21"/>
                                         <autoresizingMask key="autoresizingMask" flexibleMinX="YES" widthSizable="YES" flexibleMaxX="YES" flexibleMaxY="YES"/>
-                                        <fontDescription key="fontDescription" type="system" pointSize="17"/>
-                                        <color key="textColor" name="MysticGold"/>
+                                        <fontDescription key="fontDescription" type="boldSystem" pointSize="17"/>
+                                        <color key="textColor" name="MysticPurple"/>
                                         <nil key="highlightedColor"/>
-                                        <color key="shadowColor" name="MysticPurple"/>
+                                        <color key="shadowColor" name="MysticGold"/>
                                     </label>
                                     <segmentedControl opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="left" contentVerticalAlignment="top" segmentControlStyle="plain" selectedSegmentIndex="0" translatesAutoresizingMaskIntoConstraints="NO" id="EI2-9p-QB0">
-                                        <rect key="frame" x="7" y="270" width="386" height="32"/>
+                                        <rect key="frame" x="7" y="284" width="398" height="32"/>
                                         <autoresizingMask key="autoresizingMask" widthSizable="YES" flexibleMinY="YES" flexibleMaxY="YES"/>
+                                        <color key="backgroundColor" name="GoldBar"/>
                                         <segments>
-                                            <segment title="" image="calendar.day" catalog="system"/>
-                                            <segment title="" image="rectangle.split.3x1" catalog="system"/>
-                                            <segment title="" image="calendar" catalog="system"/>
+                                            <segment title="">
+                                                <imageReference key="image" image="calendar.day" catalog="system" renderingMode="hierarchical">
+                                                    <hierarchicalColors>
+                                                        <color systemColor="systemBackgroundColor"/>
+                                                        <color systemColor="secondaryLabelColor"/>
+                                                        <color systemColor="tertiaryLabelColor"/>
+                                                    </hierarchicalColors>
+                                                </imageReference>
+                                            </segment>
+                                            <segment title="">
+                                                <imageReference key="image" image="rectangle.split.3x1" catalog="system" renderingMode="hierarchical">
+                                                    <hierarchicalColors>
+                                                        <color systemColor="systemBackgroundColor"/>
+                                                        <color systemColor="secondaryLabelColor"/>
+                                                        <color systemColor="tertiaryLabelColor"/>
+                                                    </hierarchicalColors>
+                                                </imageReference>
+                                            </segment>
+                                            <segment title="">
+                                                <imageReference key="image" image="calendar" catalog="system" renderingMode="hierarchical">
+                                                    <hierarchicalColors>
+                                                        <color systemColor="systemBackgroundColor"/>
+                                                        <color systemColor="secondaryLabelColor"/>
+                                                        <color systemColor="tertiaryLabelColor"/>
+                                                    </hierarchicalColors>
+                                                </imageReference>
+                                            </segment>
                                         </segments>
+                                        <color key="selectedSegmentTintColor" name="MysticPurple"/>
                                         <connections>
                                             <action selector="buttonNavigationCalendar:" destination="les-QW-y6a" eventType="valueChanged" id="hCO-im-BAi"/>
                                         </connections>
                                     </segmentedControl>
+                                    <textView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" fixedFrame="YES" editable="NO" textAlignment="natural" translatesAutoresizingMaskIntoConstraints="NO" id="flP-xt-Zt2">
+                                        <rect key="frame" x="8" y="345" width="397" height="407"/>
+                                        <autoresizingMask key="autoresizingMask" widthSizable="YES" flexibleMinY="YES"/>
+                                        <color key="backgroundColor" name="PredictionColor"/>
+                                        <string key="text">Lorem ipsum dolor sit er elit lamet, consectetaur cillium adipisicing pecu, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Nam liber te conscient to factor tum poen legum odioque civiuda.</string>
+                                        <color key="textColor" systemColor="labelColor"/>
+                                        <fontDescription key="fontDescription" type="boldSystem" pointSize="15"/>
+                                        <textInputTraits key="textInputTraits" autocapitalizationType="sentences"/>
+                                    </textView>
                                 </subviews>
                             </view>
                             <toolbar opaque="NO" clearsContextBeforeDrawing="NO" contentMode="scaleToFill" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="Hdv-VX-E3L">
-                                <rect key="frame" x="0.0" y="97" width="402" height="44"/>
+                                <rect key="frame" x="0.0" y="119" width="414" height="44"/>
                                 <autoresizingMask key="autoresizingMask" widthSizable="YES" flexibleMinY="YES"/>
                                 <items/>
                             </toolbar>
                             <toolbar opaque="NO" clearsContextBeforeDrawing="NO" contentMode="scaleToFill" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="3c5-Ru-rOH">
-                                <rect key="frame" x="0.0" y="97" width="402" height="44"/>
+                                <rect key="frame" x="0.0" y="119" width="414" height="44"/>
                                 <autoresizingMask key="autoresizingMask" widthSizable="YES" flexibleMinY="YES"/>
                                 <items/>
                             </toolbar>
@@ -191,13 +231,14 @@
                         <outlet property="datesHoroscopeLabel" destination="1A7-Um-2QU" id="KK1-ir-TFo"/>
                         <outlet property="favoriteMenuItem" destination="sdv-da-JMX" id="Tcr-zF-vSQ"/>
                         <outlet property="nameHoroscopeLabel" destination="ZAw-df-e1I" id="Nj7-aR-WeL"/>
+                        <outlet property="predictionTextView" destination="flP-xt-Zt2" id="Qvk-sy-FB8"/>
                         <outlet property="shadowImageView" destination="B8G-tU-Uuc" id="nIO-fR-T1z"/>
                         <outlet property="signImageView" destination="3cO-K6-NMo" id="cu6-PJ-ISs"/>
                     </connections>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="oDp-T2-6sO" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
             </objects>
-            <point key="canvasLocation" x="1805.9701492537313" y="114.64530892448512"/>
+            <point key="canvasLocation" x="1805.7971014492755" y="114.50892857142857"/>
         </scene>
         <!--Navigation Controller-->
         <scene sceneID="l5y-eY-NN9">
@@ -205,7 +246,7 @@
                 <navigationController automaticallyAdjustsScrollViewInsets="NO" id="T8Y-oU-W2k" sceneMemberID="viewController">
                     <toolbarItems/>
                     <navigationBar key="navigationBar" contentMode="scaleToFill" largeTitles="YES" id="sNb-ju-A9Q">
-                        <rect key="frame" x="0.0" y="62" width="402" height="106"/>
+                        <rect key="frame" x="0.0" y="48" width="414" height="106"/>
                         <autoresizingMask key="autoresizingMask"/>
                         <textAttributes key="largeTitleTextAttributes">
                             <color key="textColor" name="MysticGold"/>
@@ -232,6 +273,9 @@
         <namedColor name="Favorite">
             <color red="0.33499997854232788" green="0.072999998927116394" blue="0.33499997854232788" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
         </namedColor>
+        <namedColor name="GoldBar">
+            <color red="0.9467773438" green="0.8676757812" blue="0.95703125" alpha="0.45474950540203751" colorSpace="custom" customColorSpace="displayP3"/>
+        </namedColor>
         <namedColor name="MysticBackground">
             <color red="0.71399998664855957" green="0.6470000147819519" blue="0.78799998760223389" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
         </namedColor>
@@ -239,16 +283,25 @@
             <color red="0.8320000171661377" green="0.7839999794960022" blue="0.90200001001358032" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
         </namedColor>
         <namedColor name="MysticGold">
-            <color red="0.33300000429153442" green="0.075000002980232239" blue="0.33300000429153442" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+            <color red="0.96369844675064087" green="0.86412507295608521" blue="0.96379005908966064" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
         </namedColor>
         <namedColor name="MysticPurple">
-            <color red="0.8310546875" green="0.7841796875" blue="0.9018554688" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+            <color red="0.83099997043609619" green="0.7839999794960022" blue="0.90200001001358032" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+        </namedColor>
+        <namedColor name="PredictionColor">
+            <color red="0.8310546875" green="0.7841796875" blue="0.9018554688" alpha="0.61115678359069092" colorSpace="custom" customColorSpace="displayP3"/>
         </namedColor>
         <systemColor name="labelColor">
             <color white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
         </systemColor>
         <systemColor name="secondaryLabelColor">
             <color red="0.23529411759999999" green="0.23529411759999999" blue="0.26274509800000001" alpha="0.59999999999999998" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+        <systemColor name="tertiaryLabelColor">
+            <color red="0.23529411759999999" green="0.23529411759999999" blue="0.26274509800000001" alpha="0.29803921570000003" colorSpace="custom" customColorSpace="sRGB"/>
         </systemColor>
     </resources>
 </document>

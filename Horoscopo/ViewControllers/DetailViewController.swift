@@ -17,6 +17,7 @@ class DetailViewController: UIViewController {
     @IBOutlet weak var nameHoroscopeLabel: UILabel!
     @IBOutlet weak var datesHoroscopeLabel: UILabel!
     @IBOutlet weak var shadowImageView: UIImageView!
+    @IBOutlet weak var predictionTextView: UITextView!
     
     // MARK: - lifecycle
     override func viewDidLoad() {
@@ -24,6 +25,7 @@ class DetailViewController: UIViewController {
         // Do any additional setup after loading the view.
         navigationItem.title = horoscope.name
         navigationItem.subtitle = horoscope.dates
+        predictionTextView.layer.cornerRadius = 15
         signImageView.image = horoscope.sign
         shadowImageView.image = horoscope.sign
         nameHoroscopeLabel.text = horoscope.name
@@ -31,6 +33,9 @@ class DetailViewController: UIViewController {
     
         isFavorite = SessionManager().isFavorite(id: horoscope.id)
         setFavoriteIcon()
+        Task{
+            await getHoroscopePrediction()
+        }
     }
     // MARK: - Buttons
     @IBAction func favoriteMenuClicked(_ sender: Any) {
@@ -44,6 +49,16 @@ class DetailViewController: UIViewController {
         setFavoriteIcon()
     }
     @IBAction func buttonNavigationCalendar(_ sender: UISegmentedControl) {
+        let period : String
+        switch sender.selectedSegmentIndex{
+        case 0: period = "daily"
+        case 1: period = "weekly"
+        case 2: period = "monthly"
+        default: period = "daily"
+        }
+        Task{
+            await getHoroscopePrediction(period: period)
+        }
     }
     
     @IBAction func shareMenuClicked(_ sender: Any) {
@@ -64,11 +79,31 @@ class DetailViewController: UIViewController {
             favoriteMenuItem.image = UIImage(systemName: "heart")
         }
     }
-    
-    
-    
-    
-    
+    func getHoroscopePrediction(period:String = "daily") async{
+        let urlString = "https://freehoroscopeapi.com/api/v1/get-horoscope/\(period)?sign=\(horoscope.id)"
+        guard let url = URL(string: urlString) else { return }
+        do {
+                let (data, response) = try await URLSession.shared.data(from: url)
+
+                guard let httpResponse = response as? HTTPURLResponse,
+                      httpResponse.statusCode == 200 else {
+                    print("Error de conexión")
+                    return
+                }
+
+                let json = try JSONSerialization.jsonObject(with: data) as? [String: Any]
+
+                let result = (json?["data"] as? [String: Any])?["horoscope"] as? String
+
+                if let result = result {
+                    //predictionToShare = result
+                    predictionTextView.text = result
+                }
+
+            } catch {
+                print("Error API:", error.localizedDescription)
+            }
+        }
     
     /*
     // In a storyboard-based application, you will often want to do a little preparation before navigation
